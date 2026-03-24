@@ -152,7 +152,7 @@ body {
   width: 100%;
   max-width: 920px;
   padding: 1rem 1.25rem;
-  background: #1a3a6e;
+  background: #b71c1c;
   border-radius: 4px;
 }
 
@@ -186,7 +186,7 @@ body {
 
 .thumb.is-active {
   border-color: #fff;
-  box-shadow: 0 0 0 2px #1a3a6e;
+  box-shadow: 0 0 0 2px #5c0000;
 }
 
 .footer {
