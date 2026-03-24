@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyVideoPlayer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@600;700&family=Source+Sans+3:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="page-bg" aria-hidden="true"></div>
+    <div class="page">
+      <header class="header-bar">
+        <div class="header-bar__inner">
+          <a class="header-bar__logo" href="/">MyVideoPlayer</a>
+          <nav class="header-bar__nav" aria-label="Main">
+            <a href="#about">About</a>
+            <a href="#events">Events</a>
+            <a href="#contact">Contact</a>
+          </nav>
+        </div>
+      </header>
+
+      <main class="main">
+        <div class="hero-wrap">
+          <video
+            id="hero-video"
+            class="hero-video"
+            controls
+            playsinline
+            preload="auto"
+          >
+            <source id="hero-source" src="/video/sue-vid1.mp4" type="video/mp4" />
+          </video>
+        </div>
+
+        <div class="thumb-tray" role="tablist" aria-label="Video selection">
+          <button
+            type="button"
+            class="thumb is-active"
+            role="tab"
+            aria-selected="true"
+            data-video-src="/video/sue-vid1.mp4"
+          >
+            <img src="/posters/sue-vid1-thumb.png" alt="Video 1" width="320" height="180" loading="lazy" />
+          </button>
+          <button
+            type="button"
+            class="thumb"
+            role="tab"
+            aria-selected="false"
+            data-video-src="/video/sue-vid2.mp4"
+          >
+            <img src="/posters/sue-vid2-thumb.png" alt="Video 2" width="320" height="180" loading="lazy" />
+          </button>
+          <button
+            type="button"
+            class="thumb"
+            role="tab"
+            aria-selected="false"
+            data-video-src="/video/sue-vid3.mp4"
+          >
+            <img src="/posters/sue-vid3-thumb.png" alt="Video 3" width="320" height="180" loading="lazy" />
+          </button>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <p>My Contact Information – My Social Media Links</p>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
